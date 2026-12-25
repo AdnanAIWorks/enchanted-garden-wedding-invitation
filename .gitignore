@@ -1,0 +1,24 @@
+﻿# Dependencies
+node_modules
+
+# Build output
+dist
+out
+
+# Environment / credentials
+.env
+.env.*
+!.env.example
+.vercel
+
+# Logs
+*.log
+
+# Editor / OS
+.vscode
+.idea
+.DS_Store
+Thumbs.db
+# Generated scene assets (large binaries)
+.system_generated
+

@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background-color: #071009;
+  color: #FAF8EE;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  touch-action: pan-y;
+}
+
+/* Custom delicate gold scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(7, 16, 9, 0.9);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(197, 160, 89, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(197, 160, 89, 0.7);
+}
+
+/* Luxury gold text gradient */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #FFF6E5 0%, #F3E5AB 30%, #D4AF37 60%, #C5A059 85%, #AA8542 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(to right, transparent, rgba(197, 160, 89, 0.6), transparent) 1;
+}
+
+/* Subtle cinematic vignette overlay */
+.cinematic-vignette {
+  background: radial-gradient(ellipse at center, transparent 40%, rgba(7, 16, 9, 0.75) 100%);
+  pointer-events: none;
+}
+
+/* Ambient fairytale particle animation */
+@keyframes floatPetal {
+  0% {
+    transform: translateY(0px) rotate(0deg) translateX(0px);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.6;
+  }
+  85% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(120vh) rotate(360deg) translateX(50px);
+    opacity: 0;
+  }
+}
+
+.animate-float-petal {
+  animation: floatPetal 14s linear infinite;
+}
+
+/* Soft gold glow pulse */
+@keyframes goldPulse {
+  0%, 100% {
+    opacity: 0.3;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.6;
+    transform: scale(1.05);
+  }
+}
+
+.animate-gold-pulse {
+  animation: goldPulse 4s ease-in-out infinite;
+}
+
+/* Mobile safe area padding utilities */
+.pt-safe {
+  padding-top: max(1.25rem, env(safe-area-inset-top));
+}
+
+.pb-safe {
+  padding-bottom: max(1.5rem, env(safe-area-inset-bottom));
+}
